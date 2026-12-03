@@ -1,0 +1,8 @@
+
+OrderID,Date,Customer,Product,Quantity,Price
+101,2026-01-05,Ali,Laptop,2,80000
+102,2026-01-12,Ahmed,Mouse,5,1500
+103,2026-01-18,Sara,Keyboard,3,3000
+104,2026-02-03,Ali,Monitor,1,25000
+105,2026-02-15,Hamza,Laptop,3,80000
+106,2026-03-10,Sara,Mouse,4,1500
